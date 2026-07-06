@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="bot-avatar">Q</div>
+      <div>
+        <h1>FAQ Assistant</h1>
+        <p class="subtitle">Ask me anything about Python programming</p>
+      </div>
+    </header>
+
+    <main id="chat-window" class="chat-window">
+      <div class="message bot">
+        <div class="bubble">Hi! I can answer common Python questions. Try asking something like "What is pip?"</div>
+      </div>
+    </main>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Type your question..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

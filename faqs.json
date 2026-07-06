@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is Python?",
+    "answer": "Python is a high-level, interpreted programming language known for its simple, readable syntax and wide use in web development, data science, automation, and AI."
+  },
+  {
+    "question": "How do I install Python?",
+    "answer": "Download the installer from python.org for your operating system, run it, and make sure to check 'Add Python to PATH' during installation on Windows."
+  },
+  {
+    "question": "What is pip?",
+    "answer": "Pip is Python's package manager. It lets you install and manage third-party libraries using commands like 'pip install package-name'."
+  },
+  {
+    "question": "How do I create a virtual environment?",
+    "answer": "Run 'python -m venv env_name' to create one, then activate it with 'env_name\\Scripts\\activate' on Windows or 'source env_name/bin/activate' on macOS/Linux."
+  },
+  {
+    "question": "What is the difference between a list and a tuple?",
+    "answer": "Lists are mutable (can be changed after creation) while tuples are immutable (cannot be changed). Lists use square brackets [], tuples use parentheses ()."
+  },
+  {
+    "question": "How do I read a file in Python?",
+    "answer": "Use the built-in open() function, e.g. with open('file.txt', 'r') as f: content = f.read(). This automatically closes the file afterward."
+  },
+  {
+    "question": "What is a dictionary in Python?",
+    "answer": "A dictionary is a collection of key-value pairs, defined with curly braces {}, e.g. {'name': 'Alice', 'age': 25}. Values are accessed using their keys."
+  },
+  {
+    "question": "How do I handle errors in Python?",
+    "answer": "Use try-except blocks. Put risky code inside try:, and handle possible errors inside except ExceptionType: to prevent your program from crashing."
+  },
+  {
+    "question": "What is a function in Python?",
+    "answer": "A function is a reusable block of code defined using the 'def' keyword that performs a specific task and can accept inputs (parameters) and return outputs."
+  },
+  {
+    "question": "How do I install external libraries?",
+    "answer": "Use pip, Python's package installer. For example, run 'pip install requests' in your terminal to install the requests library."
+  },
+  {
+    "question": "What is object-oriented programming in Python?",
+    "answer": "Object-oriented programming (OOP) organizes code into classes and objects, using concepts like inheritance, encapsulation, and polymorphism to structure programs."
+  },
+  {
+    "question": "How do I debug my Python code?",
+    "answer": "You can use print statements, Python's built-in debugger (pdb), or an IDE like VS Code / PyCharm with breakpoints to step through your code."
+  },
+  {
+    "question": "What is the difference between Python 2 and Python 3?",
+    "answer": "Python 3 is the current, actively maintained version with improved syntax and Unicode support by default. Python 2 reached end of life in 2020 and is no longer supported."
+  },
+  {
+    "question": "How do I comment code in Python?",
+    "answer": "Use the # symbol for single-line comments, or triple quotes \"\"\" \"\"\" for multi-line comments and docstrings."
+  },
+  {
+    "question": "What are Python decorators?",
+    "answer": "Decorators are functions that modify the behavior of another function without changing its code, applied using the @decorator_name syntax above a function definition."
+  }
+]
