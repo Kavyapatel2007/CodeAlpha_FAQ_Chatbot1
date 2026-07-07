@@ -35,7 +35,7 @@ source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 python app.py
 ```
-Open http://127.0.0.1:5000 in your browser.
+https://codealpha-faq-chatbot1.onrender.com
 
 ## Customize the FAQs
 Edit `faqs.json` and add your own question/answer pairs in this format:
